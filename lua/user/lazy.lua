@@ -15,6 +15,7 @@ require("lazy").setup {
   spec = LAZY_PLUGIN_SPEC,
   install = {
     colorscheme = { "darkplus", "default" },
+    suda = { "https://github.com/lambdalisue/suda.vim" }
   },
   ui = {
     border = "rounded",
